@@ -1,0 +1,25 @@
+[
+{
+    "id":"1",
+    "name": "Blusa",
+    "descricao": "moletom - marrom",
+    "price": "R$30,90",
+    "image": "<img src='img/blusa.png' width='100px'>"
+},
+
+{
+    "id":"2",
+    "name": "Short",
+    "descricao": "jeans",
+    "price": "R$50,90",
+    "image": "<img src='img/short.png.jpg' width='100px'>"
+},
+
+{
+    "id":"3",
+    "name": "Blusa de tricô",
+    "descricao": "tricô - branco",
+    "price": "R$60,90",
+    "image": "<img src='img/blusa.trico.png.jpg' width='100px'>"
+}
+]

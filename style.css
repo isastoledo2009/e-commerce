@@ -1,0 +1,18 @@
+body{
+background-color: rgb(241, 150, 193);
+}
+h1{
+    background-color: bisque;
+    color: rgb(241, 150, 193);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+h2{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button{
+    color:rgb(241, 150, 193) ;
+    background-color:bisque;
+}
